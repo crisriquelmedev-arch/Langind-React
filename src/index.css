@@ -1,0 +1,59 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.35)),
+    url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1800&q=60");;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  }
+
+
+h1 {
+  font-size: 2em;
+  line-height: 1.1;
+}
+
+@media (max-width: 1024px) {
+  .layout .container {
+    grid-template-columns: 1fr;
+  }
+  h1 {
+  font-size: 2rem;
+  }
+  .aside {
+    gap: 2rem;
+  }
+
+  .aside.card {
+    width: minmax(200px, 400px);
+  }
+}
+
+@media (max-width: 600px) {
+  .header-content {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .nav {
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+}

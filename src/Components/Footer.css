@@ -1,0 +1,33 @@
+.footer {
+    padding: 1rem;  
+
+}
+.footer p {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #e8e9f0;
+}
+.footer-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3rem 0;
+}
+
+.footer-social {
+    display: flex;
+    gap: 2rem;
+}
+.footer-social a {
+    color: #e8e9f0;
+    
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.footer-social a:hover {
+    color: #04061f;
+}

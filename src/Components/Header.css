@@ -1,0 +1,39 @@
+.header {
+    padding: 1rem 0;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav a {
+    font-weight: 500;
+    color: #fdfdfd;
+    text-decoration: inherit;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+}
+.nav a:hover {
+    background-color: #fdfdfd;
+    color: #535bf2;
+}
+
+.header-logo {
+    display: inline-flex;
+    align-items: center;
+    height: 2em;
+    background-color: aliceblue;
+    padding: 0.5rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: bold;
+}
+
+.nav {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    margin: auto 0;
+    padding: 0;
+}
